@@ -1,7 +1,7 @@
 # Motoki Kagami — Research Website
 
 Static research website published with GitHub Pages at:
-https://mockey-design.github.io/motokikagami.github.io/
+https://mockey-design.github.io/
 
 ## Content
 
