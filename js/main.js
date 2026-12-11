@@ -30,10 +30,10 @@
 // ---- Nav active state ----
 (function initNav() {
   const links = document.querySelectorAll('.nav-links a');
-  const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+  const currentPath = window.location.pathname.replace(/\/index\.html$/, '/');
   links.forEach(link => {
-    const href = link.getAttribute('href');
-    if (href === currentPath || (currentPath === '' && href === 'index.html')) {
+    const linkPath = new URL(link.href).pathname;
+    if (linkPath === currentPath) {
       link.classList.add('active');
       link.setAttribute('aria-current', 'page');
     }
