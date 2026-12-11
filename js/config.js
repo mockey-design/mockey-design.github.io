@@ -1,6 +1,6 @@
 const SITE_CONFIG = {
   name: "Motoki Kagami",
-  siteUrl: "https://mockey-design.github.io/motokikagami.github.io/",
+  siteUrl: "https://mockey-design.github.io/",
   // Publish only the public CV, without current unpublished research details.
   cvFile: "cv-public.pdf",
   cvReady: true,
